@@ -1,0 +1,3 @@
+# Data handling
+
+Import only user-provided exports, explicit authorized sources, or synthetic data. Consumer determines storage and retention. Preserve origin/source path, source identifiers where allowed, original units and chronology; avoid unnecessary PII. Separate measurement time from arrival time. Malformed or unknown data must be rejected or surfaced as ambiguous, never fabricated. Distinguish duplicate replay, probable duplicate and conflicting observation. Provide counts and redacted diagnostics. Publish no personal exports or identifying metadata; document authorization and robust anonymization for any non-synthetic public fixture. Mark synthetic records explicitly.

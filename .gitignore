@@ -1,0 +1,15 @@
+# Local dependencies and generated outputs
+node_modules/
+dist/
+coverage/
+.pnpm-store/
+*.tsbuildinfo
+.DS_Store
+
+# Local secrets and data
+.env
+.env.*
+!.env.example
+.local/
+private-data/
+exports/
